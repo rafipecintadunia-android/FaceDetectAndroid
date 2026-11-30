@@ -1,0 +1,18 @@
+title = "CameraK gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "gradle-publishing-credential"
+description = "Central Portal or OSSRH credential"
+regex = '''(?i:mavenCentral(?:Username|Password)|ossrh(?:Username|Password)|signing(?:KeyId|Password|SecretKeyRingFile))\s*[:=]\s*['"]?[^\s'"]+'''
+secretGroup = 1
+keywords = ["mavencentral", "ossrh", "signing"]
+
+[[rules]]
+id = "gradle-in-memory-signing-key"
+description = "ASCII-armored signing key given in gradle.properties"
+regex = '''signingInMemoryKey\s*[:=]\s*['"]?([A-Za-z0-9+/=._-]{16,})'''
+secretGroup = 1
+keywords = ["signinginmemorykey"]

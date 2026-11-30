@@ -1,0 +1,28 @@
+*.iml
+.gradle
+.idea
+.kotlin
+.DS_Store
+build
+*/build
+captures
+# Recordings the 1.x desktop recorder left in the working directory of a Sample run.
+Sample/captured_videos/
+.externalNativeBuild
+.cxx
+local.properties
+# Personal Claude Code approvals. The tracked .claude/settings.json is shared and read-only.
+.claude/settings.local.json
+xcuserdata/
+Pods/
+*.jks
+*yarn.lock
+# Signing keys and exported key files. Credentials live in ~/.gradle/gradle.properties or
+# ORG_GRADLE_PROJECT_* variables, never in this repository (see CONTRIBUTING.md).
+*.gpg
+*.asc
+# MkDocs build output
+site/
+
+# GitHub Copilot Instructions (keep local only)
+.github/copilot-instructions.md
